@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VELORA Make-up - اكتشفي منتجات الجمال والمكياج.">
+<title>VELORA Make-up | متجر فيلورا</title>
+<style>
+:root{--red:#a90008;--red2:#850006;--cream:#f5eee4;--ink:#171313;--muted:#756b64;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+header{background:var(--cream);padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #e4d9cd;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold}
+.brand img{width:70px;height:70px;object-fit:contain;border-radius:50%}
+.brand span{font-family:Georgia,serif;font-size:22px;letter-spacing:1px}
+nav{display:flex;gap:22px;font-size:14px}
+nav a:hover{color:var(--red)}
+.hero{padding:55px 6% 60px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;max-width:1200px;margin:auto}
+.hero-copy h1{font-size:clamp(32px,5vw,54px);line-height:1.25;margin:0 0 15px}
+.hero-copy h1 span{color:var(--red)}
+.hero-copy p{color:var(--muted);font-size:17px;max-width:520px}
+.btn{display:inline-block;background:var(--red);color:white;padding:12px 25px;border-radius:7px;margin-top:15px;font-weight:bold}
+.btn:hover{background:var(--red2)}
+.hero-logo{background:#fff;border-radius:18px;padding:18px;box-shadow:0 12px 35px #4a1a1712}
+.hero-logo img{display:block;width:100%;max-height:300px;object-fit:contain}
+section{padding:45px 6%;max-width:1200px;margin:auto}
+.section-title{text-align:center;margin-bottom:25px}
+.section-title h2{margin:0;font-size:30px}
+.section-title p{margin:6px 0;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.category{background:#fff;padding:23px 15px;text-align:center;border-radius:12px;border:1px solid #eadfd4}
+.category b{display:block;color:var(--red);font-size:18px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.empty{grid-column:1/-1;text-align:center;background:#fff;border:1px dashed #c9b9aa;border-radius:14px;padding:35px 18px;color:var(--muted)}
+.empty strong{display:block;color:var(--ink);font-size:19px;margin-bottom:5px}
+.how{background:#fff;border-radius:14px;padding:25px}
+.how ol{margin:10px 0 0;padding-right:22px}
+.contact{text-align:center;background:var(--red);color:white;border-radius:16px;padding:35px 20px}
+.contact p{margin:5px 0 10px;color:#f8e8e8}
+.contact .btn{background:#fff;color:var(--red)}
+footer{text-align:center;padding:25px 15px;color:var(--muted);font-size:13px}
+@media(max-width:760px){header{padding:12px 4%;flex-wrap:wrap}nav{width:100%;justify-content:center;gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding-top:35px}.hero-logo{order:-1}.categories,.products{grid-template-columns:1fr}.brand img{width:55px;height:55px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home">
+    <img src="assets/velora-logo.jpeg" alt="شعار VELORA Make-up">
+    <span>VELORA Make-up</span>
+  </a>
+  <nav>
+    <a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>جمالك يبدأ من <span>VELORA</span></h1>
+      <p>مرحباً بكِ في متجر VELORA Make-up. اكتشفي تشكيلتنا من منتجات الجمال والمكياج، واختاري ما يناسبكِ بكل سهولة.</p>
+      <a class="btn" href="#products">تصفحي المنتجات</a>
+    </div>
+    <div class="hero-logo"><img src="assets/velora-logo.jpeg" alt="VELORA Make-up"></div>
+  </div>
+
+  <section id="categories">
+    <div class="section-title"><h2>أقسام المتجر</h2><p>أضيفي أقسامك ومنتجاتك عندما تكون جاهزة</p></div>
+    <div class="categories">
+      <div class="category"><b>مكياج الوجه</b><span>منتجات الوجه</span></div>
+      <div class="category"><b>مكياج العيون</b><span>منتجات العيون</span></div>
+      <div class="category"><b>الشفاه والجمال</b><span>منتجات الشفاه والعناية</span></div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="section-title"><h2>منتجاتنا</h2><p>ستظهر المنتجات هنا بعد إضافتها</p></div>
+    <div class="products">
+      <div class="empty"><strong>قريباً… منتجات VELORA</strong>مساحة جاهزة لإضافة صور المنتجات وأسمائها وأسعارها.</div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="section-title"><h2>كيف تطلبين؟</h2></div>
+    <div class="how">
+      <ol>
+        <li>تصفحي المنتجات واختاري ما يعجبكِ.</li>
+        <li>تواصلي معنا لتأكيد توفر المنتج والسعر.</li>
+        <li>أرسلي معلومات التوصيل بعد تأكيد الطلب.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>هل لديكِ استفسار؟</h2>
+      <p>يسعدنا التواصل معكِ والإجابة عن أسئلتكِ.</p>
+      <!-- استبدلي الرابط أدناه برابط واتساب متجرك -->
+      <a class="btn" href="https://wa.me/" target="_blank" rel="noopener">تواصلي معنا عبر واتساب</a>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> VELORA Make-up — جميع الحقوق محفوظة</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
